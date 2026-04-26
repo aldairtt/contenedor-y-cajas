@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Galería</title>
+<style>
+body {
+    font-family: Arial;
+}
+
+/* CONTENEDOR */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* TARJETAS */
+.card {
+    width: 200px;
+    border: 1px solid #40208a;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border: none;
+    background-color: #8a321d;
+    color: white;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #8a321d;
+}
+</style>
+</head>
+<body>
+
+<div class="galeria">
+    <!-- 8 tarjetas -->
+    <div class="card"><h3>Titulo 1</h3><p>Descripción </p><button>Ver más</button></div>
+    <div class="card"><h3>Titulo 2</h3><p>Descripción </p><button>Ver más</button></div>
+    <div class="card"><h3>Titulo 3</h3><p>Descripción </p><button>Ver más</button></div>
+    <div class="card"><h3>Titulo 4</h3><p>Descripción </p><button>Ver más</button></div>
+    <div class="card"><h3>Titulo 5</h3><p>Descripción </p><button>Ver más</button></div>
+    <div class="card"><h3>Titulo 6</h3><p>Descripción </p><button>Ver más</button></div>
+    <div class="card"><h3>Titulo 7</h3><p>Descripción </p><button>Ver más</button></div>
+    <div class="card"><h3>Titulo 8</h3><p>Descripción </p><button>Ver más</button></div>
+</div>
+
+</body>
+</html>
